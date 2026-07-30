@@ -1,0 +1,8 @@
+{
+  "name": "CareVoice AI",
+  "description": "Multi-Lingual Smart Healthcare Companion for Seniors with AI prescription scanner, voice-first reminders, caregiver alerts, and inventory tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
+
